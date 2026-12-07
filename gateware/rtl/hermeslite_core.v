@@ -140,7 +140,7 @@ parameter       BYPASS_VERSA = 0;
 localparam      TUSERWIDTH = (AK4951 == 1) ? 16 : 2;
 
 localparam      VERSION_MAJOR = (BOARD==2) ? 8'd54 : 8'd74;
-localparam      VERSION_MINOR = 8'd2;
+localparam      VERSION_MINOR = 8'd201;   // W5EIM Ethernet Recovery beta on 7.4.2: shown as 7.4.201 so it is not mistaken for 7.4.2 or a later official release
 
 logic   [5:0]   cmd_addr;
 logic   [31:0]  cmd_data;

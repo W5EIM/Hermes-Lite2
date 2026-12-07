@@ -2,6 +2,8 @@
 
 *Experimental firmware for HL2 operators interested in remote operation.*
 
+> **Version number (Dec 7, 2026).** This beta is built on the official 7.4.2 gateware, and the source as first published still reported 7.4.2, the same as the factory firmware. Steve Haynal's own Ethernet fix is now in his 7.4.3 testing release. So that nobody confuses the three, the source on this branch now reports **7.4.201** (7.4.2 plus this Ethernet change). The RBF image in this folder was built before that change and still reports 7.4.2 until it is rebuilt. The folder keeps its original name so existing links still work.
+
 ## Why I developed this firmware
 
 I'm preparing to operate my Hermes Lite 2 remotely.
